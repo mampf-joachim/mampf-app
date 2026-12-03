@@ -1,0 +1,1 @@
+window.MAMPF={GOOGLE_CLIENT_ID:"189711079500-gci8spbsstfinvj6o1e98sofgoj0bqiu.apps.googleusercontent.com",APP_URL:"https://script.google.com/a/macros/mampf.mx/s/AKfycbwJgMN5cBV3SF8Y8WgunNn5pFuIw4epp5OS0fP26IaC5VipvtpD6mvhk5EUgDaKSm0D/exec",DOMAIN:"mampf.mx"};
